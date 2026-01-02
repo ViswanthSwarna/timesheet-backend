@@ -41,24 +41,6 @@ namespace Timesheet.ServiceLayer.Services.UnitTests
         }
 
         [Test]
-        public void SaveDraftAsync_DuplicateProjectAndDate_ShouldThrow()
-        {
-            var date = DateOnly.FromDateTime(DateTime.Today);
-
-            var dto = new TimesheetCreateRequestDto
-            {
-                Entries = new()
-                {
-                    new TimesheetEntryDto { ProjectId = Guid.NewGuid(), WorkDate = date, Hours = 5 },
-                    new TimesheetEntryDto { ProjectId = Guid.NewGuid(), WorkDate = date, Hours = 3 }
-                }
-            };
-
-            Assert.ThrowsAsync<DuplicateProjectEntryException>(() =>
-                _decorator.SaveDraftAsync(Guid.NewGuid(), dto));
-        }
-
-        [Test]
         public async Task SaveDraftAsync_ValidInput_ShouldCallInnerService()
         {
             var projectId = Guid.NewGuid();

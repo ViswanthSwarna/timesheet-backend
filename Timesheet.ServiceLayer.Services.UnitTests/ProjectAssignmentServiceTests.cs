@@ -9,9 +9,6 @@ using TimeSheet.ServiceLayer.services.projects.interfaces;
 
 namespace Timesheet.ServiceLayer.Services.UnitTests
 {
-
-namespace TimeSheet.Tests.ServiceLayer.projects
-    {
         [TestFixture]
         public class ProjectAssignmentServiceTests
         {
@@ -169,8 +166,5 @@ namespace TimeSheet.Tests.ServiceLayer.projects
             }
 
         }
-    }
-
-
 
 }
