@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="TimeSheet.Api/TimeSheet.Api.csproj" />
+  <Project Path="TimeSheet.Constants/TimeSheet.Constants.csproj" />
+  <Project Path="TimeSheet.Domain/TimeSheet.Domain.csproj" />
+  <Project Path="TimeSheet.Infrastructure/TimeSheet.Infrastructure.csproj" />
+  <Project Path="Timesheet.ServiceLayer.Services.UnitTests/Timesheet.ServiceLayer.Services.UnitTests.csproj" Id="7abb549a-5772-49e6-9e7a-37aeaa4db36c" />
+  <Project Path="TimeSheet.ServiceLayer/TimeSheet.ServiceLayer.csproj" />
+</Solution>

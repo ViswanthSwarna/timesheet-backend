@@ -1,0 +1,7 @@
+@TimeSheet.Api_HostAddress = http://localhost:5219
+
+GET {{TimeSheet.Api_HostAddress}}/project/
+Accept: application/json
+
+
+###
